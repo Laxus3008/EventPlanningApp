@@ -1,0 +1,13 @@
+﻿@model ClassLibrary.Models.Event
+
+<form asp-action="CreateEvent" method="post">
+
+    <input asp-for="Name" placeholder="Name" />
+    <input asp-for="Date" type="date" />
+    <input asp-for="Location" placeholder="Location" />
+    <input asp-for="Type" placeholder="Type" />
+    <input asp-for="Budget" placeholder="Budget" />
+
+    <button type="submit">Save</button>
+
+</form>

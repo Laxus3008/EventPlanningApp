@@ -1,0 +1,15 @@
+﻿@model ClassLibrary.Models.Event
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="EventId" />
+
+    <input asp-for="Name" />
+    <input asp-for="Date" type="date" />
+    <input asp-for="Location" />
+    <input asp-for="Type" />
+    <input asp-for="Budget" />
+
+    <button type="submit">Update</button>
+
+</form>
